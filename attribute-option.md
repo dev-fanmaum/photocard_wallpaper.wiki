@@ -4,7 +4,7 @@
 
 wallpaper view crop guide line color option 
 
-####defulat value '#000000(black)'
+#### defulat value '#000000(black)'
 ```
     <com.photocard.wallpaper.WallPaperView
             ...
@@ -12,11 +12,11 @@ wallpaper view crop guide line color option
             .../>
 ```
 
-###overlay_border_scale_size
+### overlay_border_scale_size
 
 crop view scale size 
 
-####defulat value `0.9`
+#### defulat value `0.9`
 
 [![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot5_capture.png)]
 this scale `0.5` size 
