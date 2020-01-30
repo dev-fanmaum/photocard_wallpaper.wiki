@@ -1,6 +1,6 @@
 ### overlay_border_color
 
-[![](https://github.com/dev-fanmaum/photocard_wallpaper/wiki/overlay_border_color_capture.png)]
+[![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png)]
 
 wallpaper view crop guide line color option 
 
@@ -18,10 +18,10 @@ crop view scale size
 
 ####defulat value `0.9`
 
-[![](https://github.com/dev-fanmaum/photocard_wallpaper/wiki/overlay_device_box_scale_dot5_capture.png)]
+[![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot5_capture.png)]
 this scale `0.5` size 
 
-[![](https://github.com/dev-fanmaum/photocard_wallpaper/wiki/overlay_device_box_scale_dot9_capture.png)]
+[![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot9_capture.png)]
 this scale `0.9` size
 
 ```
