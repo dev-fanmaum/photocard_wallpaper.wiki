@@ -18,11 +18,10 @@ crop view scale size
 
 #### defulat value `0.9`
 
-[![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot5_capture.png)]
-this scale `0.5` size 
 
-[![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot9_capture.png)]
-this scale `0.9` size
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot5_capture.png" width="400" height="400">
+
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot9_capture.png" width="400" height="400">
 
 ```
     <com.photocard.wallpaper.WallPaperView
