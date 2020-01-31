@@ -12,7 +12,7 @@ wallpaper view crop guideline color option
             .../>
 ```
 
-### overlay_border_scale_size
+### overlay_device_box_scale
 
 crop view scale size 
 
@@ -31,20 +31,31 @@ crop view scale size
             .../>
 ```
 
-###overlay_border_stock_width
+### overlay_border_stock_width
 
-####defulat value `1dp`
+#### defulat value `1dp`
+
+
+|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_stock_width_1dp.png" width="400" height="400">|
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_stock_width_5dp.png" width="400" height="400">|
+|--|--|
+|width 1dp|width 5dp|
 
 ```
     <com.photocard.wallpaper.WallPaperView
             ...
-            app:overlay_device_box_scale="{float}"
+            overlay_border_stock_width="{dimension}"
             .../>
 ```
 
-overlay_device_box_scale
+### overlay_outer_color
 
+#### default `#000000(black)`
 
-overlay_outer_color
+|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_outer_color_default.png" width="400" height="400">|
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_outer_color_50000000.png" width="400" height="400">|
+|--|--|
+|color `default`|color `#5000000`|
+
 overlay_inner_drawable
 overlay_inner_drawable_alpha
