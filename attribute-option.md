@@ -44,18 +44,52 @@ crop view scale size
 ```
     <com.photocard.wallpaper.WallPaperView
             ...
-            overlay_border_stock_width="{dimension}"
+            app:overlay_border_stock_width="{dimension}"
             .../>
 ```
 
 ### overlay_outer_color
 
-#### default `#000000(black)`
+#### default `#50000000`
 
-|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_outer_color_default.png" width="400" height="400">|
-<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_outer_color_50000000.png" width="400" height="400">|
+```
+    <com.photocard.wallpaper.WallPaperView
+            ...
+            app:overlay_outer_color="{color}"
+            .../>
+```
+
+### overlay_inner_drawable
+
+#### default `null`
+
+```
+    <com.photocard.wallpaper.WallPaperView
+            ...
+            app:overlay_inner_drawable="{drawable}"
+            .../>
+```
+
+you can't `wallpaper_crop_base` drawable
+this is a provider lib support drawable file
+
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/wall_paper_inner_crop_bsae_example.png" width="400" height="400">
+
+### overlay_inner_drawable_alpha
+
+#### Range : `0 ~ 255`
+#### defulat `150`
+
+inner drawable alpha setting 
+
+|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/inner_drawable_alpha_100.png" width="400" height="400">|
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/inner_drawable_alpha_255.png" width="400" height="400">|
 |--|--|
-|color `default`|color `#5000000`|
+|alpha 100|alpha 255|
 
-overlay_inner_drawable
-overlay_inner_drawable_alpha
+```
+    <com.photocard.wallpaper.WallPaperView
+            ...
+            app:overlay_inner_drawable_alpha="{integer(0~255)}"
+            .../>
+```
