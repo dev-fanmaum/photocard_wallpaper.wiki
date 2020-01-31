@@ -1,6 +1,6 @@
 ### overlay_border_color
 
-![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png){height = 50px width=30px}
+![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png){height ="50px" width="30px"}
 
 wallpaper view crop guide line color option 
 
