@@ -1,6 +1,6 @@
 ### overlay_border_color
 
-<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png" width="600" height="400">
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png" width="400" height="400">
 
 wallpaper view crop guideline color option 
 
