@@ -2,7 +2,7 @@
 
 ![](https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png){: width="100" height="100"}
 
-<img src="/img/myImg.png" width="100" height="100">
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png" width="100" height="100">
 
 wallpaper view crop guide line color option 
 
