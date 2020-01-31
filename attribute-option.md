@@ -4,7 +4,7 @@
 
 wallpaper view crop guideline color option 
 
-#### defulat value '#000000(black)'
+#### defulat value `#000000(black)`
 ```
     <com.photocard.wallpaper.WallPaperView
             ...
@@ -19,9 +19,10 @@ crop view scale size
 #### defulat value `0.9`
 
 
-<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot5_capture.png" width="400" height="400">
-
-<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot9_capture.png" width="400" height="400">
+|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot5_capture.png" width="400" height="400">|
+<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_device_box_scale_dot9_capture.png" width="400" height="400">|
+|--|--|
+|scale 0.5|scale 0.9|
 
 ```
     <com.photocard.wallpaper.WallPaperView
