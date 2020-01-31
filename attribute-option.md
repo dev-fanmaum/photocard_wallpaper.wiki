@@ -36,7 +36,7 @@ crop view scale size
 #### defulat value `1dp`
 
 
-|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_stock_width_1dp.png" width="400" height="400">|
+|<img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_color_capture.png" width="400" height="400">|
 <img src="https://github.com/dev-fanmaum/photocard_wallpaper/blob/Master/wiki/overlay_border_stock_width_5dp.png" width="400" height="400">|
 |--|--|
 |width 1dp|width 5dp|
